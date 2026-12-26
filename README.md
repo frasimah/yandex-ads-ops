@@ -19,7 +19,7 @@
 - [`references/audit-scoring-and-strategies.md`](./references/audit-scoring-and-strategies.md) — дерево выбора стратегий ЕПК, механика недельных бюджетов 2026 (`≥ 10` конв./нед, перенос `30%`, `35%`/день), `3× Kill Rule`, медиана CTR и скоринг аудита `0–100` (`A–F`) с `Quick Wins`.
 - [`references/blocked-placements.md`](./references/blocked-placements.md) — живой справочник запрещённых площадок и правило его регулярного пополнения.
 - [`references/blocked-search-partners.txt`](./references/blocked-search-partners.txt) — список поисковых партнёров для Поиска (`23` домена, без `yandex.ru`/`ya.ru`).
-- [`references/blocked-rsya-placements.txt`](./references/blocked-rsya-placements.txt) — блэклист РСЯ / мобильных приложений / игр / шагомеров / CTV / DSP (`104` площадки).
+- [`references/blocked-rsya-placements.txt`](./references/blocked-rsya-placements.txt) — блэклист РСЯ / мобильных приложений / игр / шагомеров / CTV / DSP (`108` площадок).
 
 ## Установка
 

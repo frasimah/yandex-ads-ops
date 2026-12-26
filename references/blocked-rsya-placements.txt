@@ -81,6 +81,7 @@ linkdesks.merge.gossipstreet
 lord2025film.ru
 mail.ru
 mail.yandex.ru
+muzvox.org
 ok.ru
 org.aka.messenger
 pdf.reader.pdfviewer.pdfeditor
@@ -93,6 +94,7 @@ ru.skillcap.narde
 rutube.ru
 rutuner.ru
 se.maginteractive.quizduel2
+shedevrum.ai
 spell.word.screw.sort.puzzle
 sport-strana.ru
 triple.sorting.bubble.fish.match
@@ -102,3 +104,5 @@ tv.kanali.online.tvigotv
 video.yandex.ru
 vkvideo.ru
 webcams365.online
+ya-turbo.ru
+фонобеседа.рф

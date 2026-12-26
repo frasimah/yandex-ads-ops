@@ -2,7 +2,7 @@
 
 Сырые файлы для копирования прямо в `Управление показами на площадках → Запрет показов на площадках`:
 - **Поиск (поисковые партнёры, 23 домена):** [blocked-search-partners.txt](./blocked-search-partners.txt)
-- **РСЯ / мобильные приложения / CTV / DSP (104 площадки):** [blocked-rsya-placements.txt](./blocked-rsya-placements.txt)
+- **РСЯ / мобильные приложения / CTV / DSP (108 площадок):** [blocked-rsya-placements.txt](./blocked-rsya-placements.txt)
 
 ## Правило обновления списка
 1. При каждом аудите отчётов Директа (`Площадки`, `Расход > 0`, `Отказы > 50%` или подозрительные пакеты `com.*` / DSP / агрегаторы) **сразу дописывать новые мусорные домены и bundle ID** в соответствующий `.txt` файл и в этот `.md`.
@@ -48,7 +48,7 @@ wildberries.ru
 
 ---
 
-## 2. Полный блэклист РСЯ / мобильных приложений / игр / CTV / DSP (104 площадки)
+## 2. Полный блэклист РСЯ / мобильных приложений / игр / CTV / DSP (108 площадок)
 
 Собран по фактическим выгрузкам Директа (включая отчёты `Connected TV`, где под видом Smart TV крутились мобильные Android-игры, шагомеры, PDF-ридеры, `ru.ok.android` и `dsp-betweenx.yandex.ru`).
 
@@ -136,6 +136,7 @@ linkdesks.merge.gossipstreet
 lord2025film.ru
 mail.ru
 mail.yandex.ru
+muzvox.org
 ok.ru
 org.aka.messenger
 pdf.reader.pdfviewer.pdfeditor
@@ -148,6 +149,7 @@ ru.skillcap.narde
 rutube.ru
 rutuner.ru
 se.maginteractive.quizduel2
+shedevrum.ai
 spell.word.screw.sort.puzzle
 sport-strana.ru
 triple.sorting.bubble.fish.match
@@ -157,4 +159,6 @@ tv.kanali.online.tvigotv
 video.yandex.ru
 vkvideo.ru
 webcams365.online
+ya-turbo.ru
+фонобеседа.рф
 ```
