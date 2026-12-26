@@ -14,7 +14,9 @@
   - Операторы Яндекс Директа, ловушка `Мало показов`, кросс-минусация и аудит посадочных страниц;
   - YML-фиды, Яндекс Товары, Вебмастер и Яндекс Бизнес;
   - Протокол работы с поддержкой (апрувы, запрет просьб про «антифрод», разбор `.xlsx` и `state=`, объяснение каждого спорного клика).
-- [`references/ads-copy-and-extensions.md`](./references/ads-copy-and-extensions.md) — гайд по текстам объявлений (`56` / `30` / `81` / `20` симв.), проверке URL/UTM, A/B-тестам и всем расширениям (быстрые ссылки `4–8` с описаниями, уточнения, Яндекс Бизнес, цены, изображения, промоакция).
+- [`references/ads-copy-and-extensions.md`](./references/ads-copy-and-extensions.md) — гайд по текстам и комбинаторным объявлениям ЕПК (спеки фото `1:1`, `4:3`, `16:9` и видео), проверке URL/UTM, A/B-тестам и всем расширениям (быстрые ссылки `4–8` с описаниями, уточнения, Яндекс Бизнес, цены, промоакция).
+- [`references/compliance-and-moderation.md`](./references/compliance-and-moderation.md) — комплаенс и модерация РФ 2026: закон о русском языке с `01.03.2026`, ЕРИР/ОРД и проверка `ErirAdDescription`, запреты/лицензии и модерация элементов комбинаторных объявлений.
+- [`references/audit-scoring-and-strategies.md`](./references/audit-scoring-and-strategies.md) — дерево выбора стратегий ЕПК, механика недельных бюджетов 2026 (`≥ 10` конв./нед, перенос `30%`, `35%`/день), `3× Kill Rule`, медиана CTR и скоринг аудита `0–100` (`A–F`) с `Quick Wins`.
 - [`references/blocked-placements.md`](./references/blocked-placements.md) — живой справочник запрещённых площадок и правило его регулярного пополнения.
 - [`references/blocked-search-partners.txt`](./references/blocked-search-partners.txt) — список поисковых партнёров для Поиска (`23` домена, без `yandex.ru`/`ya.ru`).
 - [`references/blocked-rsya-placements.txt`](./references/blocked-rsya-placements.txt) — блэклист РСЯ / мобильных приложений / игр / шагомеров / CTV / DSP (`104` площадки).
