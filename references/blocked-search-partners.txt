@@ -4,8 +4,6 @@ nova.rambler.ru
 search.rambler.ru
 rambler.ru
 mail.ru
-images.yandex.ru
-video.yandex.ru
 bing.com
 poisk.ru
 price.ru
